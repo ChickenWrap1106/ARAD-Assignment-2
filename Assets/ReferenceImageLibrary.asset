@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5703986315055947673
+  m_GuidHigh: 5682629842580572552
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5639563317916951244
+      m_GuidHigh: 11425455431547561135
+    m_SerializedTextureGuid:
+      m_GuidLow: 1487393993866821070
+      m_GuidHigh: 13061923909877273066
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: DOOM
+    m_Texture: {fileID: 2800000, guid: f57b3dce48f414a4ea916a4b974645b5, type: 3}
