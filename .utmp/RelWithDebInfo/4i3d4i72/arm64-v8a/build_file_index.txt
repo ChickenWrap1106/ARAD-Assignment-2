@@ -1,0 +1,2 @@
+C:\Users\irhas\School Unity Files\Year 2 Sem 2\ARAD\ARAD_Assignment 2_Irhas bin Imran_2502255I\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\irhas\School Unity Files\Year 2 Sem 2\ARAD\ARAD_Assignment 2_Irhas bin Imran_2502255I\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
